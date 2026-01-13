@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCA Study Materials</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+
+    body {
+      background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(0,0,0,0.4);
+      backdrop-filter: blur(6px);
+    }
+
+    header h1 { font-size: 2.2rem; letter-spacing: 1px; }
+    header p { opacity: 0.8; margin-top: 6px; }
+
+    .container {
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .subject {
+      background: rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 25px;
+      cursor: pointer;
+      transition: transform 0.3s, background 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .subject:hover {
+      transform: translateY(-6px) scale(1.02);
+      background: rgba(255,255,255,0.15);
+    }
+
+    .subject h2 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    .subject span {
+      font-size: 0.9rem;
+      opacity: 0.75;
+    }
+
+    /* Folder View */
+    .folder-view {
+      position: fixed;
+      inset: 0;
+      background: rgba(10,20,30,0.97);
+      display: none;
+      flex-direction: column;
+      padding: 25px;
+      animation: zoomIn 0.4s ease;
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .folder-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .folder-header h2 { font-size: 1.6rem; }
+
+    .close-btn {
+      background: crimson;
+      border: none;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .item {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 14px;
+      text-align: center;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .item:hover {
+      background: rgba(255,255,255,0.18);
+      transform: translateY(-4px);
+    }
+
+    .item h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      opacity: 0.7;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MCA Study Materials</h1>
+  <p>One platform • All subjects • File-like learning experience</p>
+</header>
+
+<section class="container">
+  <div class="subject" onclick="location.href='Operating Systems.html'">
+    <h2>Operating Systems</h2>
+    <span>Processes • Memory • File System</span>
+  </div>
+
+  <div class="subject" onclick="location.href='DAA.html'">
+    <h2>DAA</h2>
+    <span>Arrays • Trees • Graphs</span>
+  </div>
+
+  <div class="subject" onclick="location.href='DMS.html'">
+    <h2>DMS</h2>
+    <span>SQL • Normalization • Transactions</span>
+  </div>
+
+  <div class="subject" onclick="location.href='Computerorganization.html'">
+    <h2>Computer Organization</h2>
+    <span>OSI • TCP/IP • Routing</span>
+  </div>
+
+  <div class="subject" onclick="location.href='ManagaementAccountancy.html'">
+    <h2>Managaement Accountancy</h2>
+    <span>SDLC • UML • Testing</span>
+  </div>
+
+  <div class="subject" onclick="location.href='C&DS.html'">
+    <h2>C &DS</h2>
+    <span>HTML • CSS • JS</span>
+  </div>
+</section>
+
+<footer>
+  © 2026 MCA Digital Study Platform
+</footer>
+
+</body>
+</html>
